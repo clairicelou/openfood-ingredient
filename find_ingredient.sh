@@ -38,7 +38,7 @@ done
 
 # Pipeline (comma-separated)
 tmp_matches="$(mktemp)"
-csvcut -c ingredients_text,product_name,code "$CSV" \
+csvcut -t -c ingredients_text,product_name,code "$CSV" \
     | csvgrep -c ingredients_text -r "(?i)${INGREDIENT}" \
     | csvcut -c product_name,code \
     | csvformat -T \
