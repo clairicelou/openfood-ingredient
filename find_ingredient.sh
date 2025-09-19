@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/usr/bin/env bash
 # Usage: ./find_ingredient.sh -i "<ingredient>" -d /path/to/folder
 # Input: products.csv (CSV) must exist inside the folder.
 # Output: product_name<TAB>code for matches, then a final count line.
